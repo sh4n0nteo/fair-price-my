@@ -625,6 +625,11 @@
     "name_en": "Local goat/mutton, bone-in"
   },
   {
+    "item_code": 1370,
+    "name_ms": "DAGING LEMBU IMPORT (TOPSIDE)",
+    "name_en": "Imported beef (topside)"
+  },
+  {
     "item_code": 1375,
     "name_ms": "DAGING KERBAU IMPORT (INDIA) * (SILVERSIDE)",
     "name_en": "Imported buffalo meat, silverside (India)"
