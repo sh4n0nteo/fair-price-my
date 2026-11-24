@@ -1,8 +1,8 @@
 {
-  "built_at": "2026-11-17T08:06:28+00:00",
+  "built_at": "2026-11-24T10:04:58+00:00",
   "window": {
-    "start": "2026-10-20",
-    "end": "2026-11-16"
+    "start": "2026-10-27",
+    "end": "2026-11-23"
   },
   "source_files": [
     {
@@ -23,16 +23,16 @@
     }
   ],
   "rows": {
-    "in": 1674962,
-    "kept": 1629475,
+    "in": 1678951,
+    "kept": 1633199,
     "dropped": {
-      "excluded_item": 19082,
-      "outlier": 264,
-      "unknown_item": 26141
+      "excluded_item": 18919,
+      "outlier": 508,
+      "unknown_item": 26325
     }
   },
-  "premise_item_prices": 234735,
-  "groups_out": 24020,
+  "premise_item_prices": 233767,
+  "groups_out": 23834,
   "controlled_items": [
     {
       "item_code": 918,
@@ -41,8 +41,8 @@
       "unit": "1kg",
       "controlled_price": 2.5,
       "market_modal_price": 2.5,
-      "n_premises": 878,
-      "share_at_modal": 0.998
+      "n_premises": 862,
+      "share_at_modal": 0.999
     },
     {
       "item_code": 1589,
@@ -51,7 +51,7 @@
       "unit": "1kg",
       "controlled_price": 2.85,
       "market_modal_price": 2.85,
-      "n_premises": 1958,
+      "n_premises": 1949,
       "share_at_modal": 0.986
     },
     {
@@ -61,86 +61,86 @@
       "unit": "1kg",
       "controlled_price": 2.95,
       "market_modal_price": 2.95,
-      "n_premises": 697,
-      "share_at_modal": 0.983
+      "n_premises": 682,
+      "share_at_modal": 0.978
     }
   ],
   "controlled_warnings": [],
   "stale_days": 14,
   "translations": {
-    "in_scope": 284,
-    "in_scope_needs_review": 284
+    "in_scope": 285,
+    "in_scope_needs_review": 285
   },
   "districts": [
     {
       "slug": "bandar-tun-razak",
       "state": "W.P. Kuala Lumpur",
       "district": "Bandar Tun Razak",
-      "items": 265,
-      "groups": 807
+      "items": 267,
+      "groups": 829
     },
     {
       "slug": "barat-daya",
       "state": "Pulau Pinang",
       "district": "Barat Daya",
-      "items": 262,
-      "groups": 1060
+      "items": 260,
+      "groups": 1058
     },
     {
       "slug": "batu",
       "state": "W.P. Kuala Lumpur",
       "district": "Batu",
-      "items": 261,
-      "groups": 948
+      "items": 257,
+      "groups": 801
     },
     {
       "slug": "bukit-bintang",
       "state": "W.P. Kuala Lumpur",
       "district": "Bukit Bintang",
       "items": 265,
-      "groups": 676
+      "groups": 675
     },
     {
       "slug": "cheras",
       "state": "W.P. Kuala Lumpur",
       "district": "Cheras",
-      "items": 271,
-      "groups": 1072
+      "items": 272,
+      "groups": 1077
     },
     {
       "slug": "cyberjaya",
       "state": "W.P. Putrajaya",
       "district": "Cyberjaya",
-      "items": 235,
-      "groups": 725
+      "items": 233,
+      "groups": 716
     },
     {
       "slug": "gombak",
       "state": "Selangor",
       "district": "Gombak",
-      "items": 251,
+      "items": 252,
       "groups": 958
     },
     {
       "slug": "hulu-langat",
       "state": "Selangor",
       "district": "Hulu Langat",
-      "items": 251,
-      "groups": 1053
+      "items": 248,
+      "groups": 1040
     },
     {
       "slug": "johor-bahru",
       "state": "Johor",
       "district": "Johor Bahru",
-      "items": 271,
-      "groups": 1279
+      "items": 279,
+      "groups": 1308
     },
     {
       "slug": "kepong",
       "state": "W.P. Kuala Lumpur",
       "district": "Kepong",
-      "items": 271,
-      "groups": 902
+      "items": 269,
+      "groups": 893
     },
     {
       "slug": "klang",
@@ -153,70 +153,70 @@
       "slug": "kuala-langat",
       "state": "Selangor",
       "district": "Kuala Langat",
-      "items": 205,
-      "groups": 489
+      "items": 206,
+      "groups": 490
     },
     {
       "slug": "lembah-pantai",
       "state": "W.P. Kuala Lumpur",
       "district": "Lembah Pantai",
-      "items": 262,
-      "groups": 996
+      "items": 261,
+      "groups": 976
     },
     {
       "slug": "petaling",
       "state": "Selangor",
       "district": "Petaling",
-      "items": 261,
-      "groups": 1103
+      "items": 262,
+      "groups": 1097
     },
     {
       "slug": "petaling-jaya",
       "state": "Selangor",
       "district": "Petaling Jaya",
       "items": 259,
-      "groups": 1000
+      "groups": 996
     },
     {
       "slug": "seberang-perai-selatan",
       "state": "Pulau Pinang",
       "district": "Seberang Perai Selatan",
-      "items": 241,
+      "items": 240,
       "groups": 788
     },
     {
       "slug": "seberang-perai-tengah",
       "state": "Pulau Pinang",
       "district": "Seberang Perai Tengah",
-      "items": 264,
-      "groups": 1093
+      "items": 263,
+      "groups": 1089
     },
     {
       "slug": "seberang-perai-utara",
       "state": "Pulau Pinang",
       "district": "Seberang Perai Utara",
-      "items": 264,
-      "groups": 1109
+      "items": 261,
+      "groups": 1102
     },
     {
       "slug": "segambut",
       "state": "W.P. Kuala Lumpur",
       "district": "Segambut",
-      "items": 258,
-      "groups": 926
+      "items": 259,
+      "groups": 924
     },
     {
       "slug": "sepang",
       "state": "Selangor",
       "district": "Sepang",
-      "items": 244,
-      "groups": 711
+      "items": 243,
+      "groups": 705
     },
     {
       "slug": "seputeh",
       "state": "W.P. Kuala Lumpur",
       "district": "Seputeh",
-      "items": 258,
+      "items": 257,
       "groups": 642
     },
     {
@@ -224,35 +224,35 @@
       "state": "W.P. Kuala Lumpur",
       "district": "Setiawangsa",
       "items": 264,
-      "groups": 983
+      "groups": 988
     },
     {
       "slug": "timur-laut",
       "state": "Pulau Pinang",
       "district": "Timur Laut",
       "items": 263,
-      "groups": 1096
+      "groups": 1083
     },
     {
       "slug": "titiwangsa",
       "state": "W.P. Kuala Lumpur",
       "district": "Titiwangsa",
-      "items": 259,
-      "groups": 779
+      "items": 258,
+      "groups": 778
     },
     {
       "slug": "wangsa-maju",
       "state": "W.P. Kuala Lumpur",
       "district": "Wangsa Maju",
-      "items": 261,
-      "groups": 819
+      "items": 262,
+      "groups": 821
     },
     {
       "slug": "wp-putrajaya",
       "state": "W.P. Putrajaya",
       "district": "Wp Putrajaya",
-      "items": 237,
-      "groups": 1117
+      "items": 235,
+      "groups": 1111
     }
   ],
   "districts_without_data": [
@@ -282,6 +282,13 @@
       "unknown_item_rows": 26141,
       "unknown_item_codes": 14,
       "unknown_item_pct": 1.56
+    },
+    {
+      "window_end": "2026-11-23",
+      "rows_in": 1678951,
+      "unknown_item_rows": 26325,
+      "unknown_item_codes": 14,
+      "unknown_item_pct": 1.57
     }
   ]
 }
