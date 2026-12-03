@@ -71,7 +71,8 @@ def test_stalled_warning_sets_github_output(tmp_path, monkeypatch, capsys):
     (out / "manifest.json").write_text(prev.read_text())
     gh = tmp_path / "gh_output"
     monkeypatch.setenv("GITHUB_OUTPUT", str(gh))
-    assert gates.main([str(prev), str(out)]) == 0
+    # pin --today: without it main() uses the real clock and this fails 14 days after TODAY
+    assert gates.main([str(prev), str(out), "--today", TODAY.isoformat()]) == 0
     assert "::warning::Source stalled" in capsys.readouterr().out
     assert gh.read_text() == "stalled=true\n"
 
